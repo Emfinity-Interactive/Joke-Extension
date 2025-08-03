@@ -1,4 +1,4 @@
-
+# If you enjoy this extension, consider supporting me on [GitHub Sponsors](https://github.com/sponsors/Emfinity-Interactive).
 # Joke Extension
 
 Fetches and displays jokes from JokeAPI in VS Code notifications.
