@@ -1,7 +1,8 @@
 # If you enjoy this extension, consider supporting me on [GitHub Sponsors](https://github.com/sponsors/Emfinity-Interactive).
-# Joke Extension
 
-Fetches and displays jokes from JokeAPI in VS Code notifications.
+# Cat Laughs Jokes
+
+Cat Laughs Jokes brings you random jokes with a fun icon inspired by my own cat. Enjoy jokes that could make my cat laugh during your coding breaks!
 
 ## Features
 
