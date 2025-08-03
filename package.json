@@ -1,0 +1,72 @@
+{
+  "name": "joke-extension",
+  "displayName": "Joke Extension",
+  "description": "Shows jokes from JokeAPI in VS Code notifications",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.102.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "joke-extension.showJoke",
+        "title": "Show me a joke!"
+      }
+    ],
+    "configuration": {
+      "type": "object",
+      "title": "Joke Extension Settings",
+      "properties": {
+        "jokeExtension.category": {
+          "type": "string",
+          "default": "Any",
+          "enum": ["Any", "Programming", "Misc", "Dark", "Pun", "Spooky", "Christmas"],
+          "description": "Default joke category. Select 'Any' to get jokes from all categories."
+        },
+        "jokeExtension.language": {
+          "type": "string",
+          "default": "en",
+          "enum": ["en", "de", "es", "fr", "pt"],
+          "description": "Default joke language"
+        },
+        "jokeExtension.interval": {
+          "type": "number",
+          "default": 0,
+          "description": "Interval in minutes for scheduled jokes (0 to disable)"
+        },
+        "jokeExtension.modal": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show jokes in modal notification (center of screen) or normal notification (bottom right)."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@types/vscode": "^1.102.0",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.25.1",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
